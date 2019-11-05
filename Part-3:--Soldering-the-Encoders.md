@@ -1,1 +1,9 @@
-Coming soon!
+When you receive your encoders, they come partially assembled.  All of the hard soldering is done for you, but you will have to solder the encoders and headers onto the boards, as well as short out some spots on the boards to set their i2c addresses.  This is all easy stuff, though.
+
+You should receive in your package:
+- Eight ic2Encoder Boards
+- Eight RGB Encoders
+- Eight pairs of right-angle headers (eight male and eight female)
+- Eight knobs (whichever design you chose at order time)
+
+First, solder the headers onto to boards.  If you do the encoders first, you'll be fighting to keep the headers in place.

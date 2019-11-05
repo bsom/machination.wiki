@@ -19,3 +19,4 @@ The build requires the following items:
 - StarTech UUSBHAUB6IN 6 inch Micro USB to USB A cable: This is the shortest Micro USB cable I could find.  Make sure it is not a charging-only cable as it has to carry data as well
 - 18" USB Micro to USB A cable: This cable should come with the WaveShare Display
 - HDMI U-Turn Adapter: This adapter should come with the WaveShare Display
+- Panel-mount power adapter jack 5.5mm x 2.1mm: The ones in the HARDWARE.MD file are cool as they are metal and include a little plug to keep them free from debris when not in use.

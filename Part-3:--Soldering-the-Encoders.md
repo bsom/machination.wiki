@@ -7,3 +7,5 @@ You should receive in your package:
 - Eight knobs (whichever design you chose at order time)
 
 First, solder the headers onto to boards.  If you do the encoders first, you'll be fighting to keep the headers in place.
+
+TO BE CONTINUED

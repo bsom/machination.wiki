@@ -6,6 +6,6 @@ You should receive in your package:
 - Eight pairs of right-angle headers (eight male and eight female)
 - Eight knobs (whichever design you chose at order time)
 
-First, solder the headers onto to boards.  If you do the encoders first, you'll be fighting to keep the headers in place.
+First, solder the headers onto the boards.  If you do the encoders first, you'll be fighting to keep the headers in place.
 
 TO BE CONTINUED

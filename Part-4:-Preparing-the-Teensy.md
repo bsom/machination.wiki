@@ -1,5 +1,14 @@
-In order to program the Teensy, you'll need to install the Arduino development environment available at [arduino.cc](http://arduino.cc).  You will need the Desktop version, the web version isn't going to work for us as we need to install the Teensy libraries next.
+A pre-compiled HEX file is supplied for programming the Teensy.  These instructions are for using the Teensy Loader application to load the HEX file into the Teensy.  
 
-Once the Arduino Desktop software in installed, run it once so it can complete its installation, then quit it.
+Download and install the Teensy Loader application from PJRC.  It is available [here](https://www.pjrc.com/teensy/loader.html).
 
-Next, install the PJRC Teensyduino Libraries available at [pjrc.com](https://www.pjrc.com/teensy/td_download.html).  Run the installer and point it to the Arduino software you just installed.  When prompted, just select all of the libraries included in the Teensyduino installer.  We really only need two or three of them, but installing all of them won't hurt.
+- Plug your Teensy into your computer using a Micro USB cable
+- Run the Teensy Loader software and select **File | Open HEX File** 
+- Navigate to the machination.ino.hex file and click **Open**
+- Press the button on your Teensy to start the programming, which should complete quickly
+
+And now your Teensy is programmed, but it still needs headers in the right spot, which we'll do next.
+
+If you wish to edit the code yourself, you will need to install the Arduino development software available at [arduino.cc](http://arduino.cc) and the Teensyduino libraries available at [pjrc.com](https://www.pjrc.com/teensy/td_download.html).
+
+TO BE CONTINUED

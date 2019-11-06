@@ -34,7 +34,7 @@ We need to set an i2c address for each board. Luckily, the encoder boards have i
 
 ![](https://github.com/bsom/machination/raw/master/images/encoders_back_of_ring.png)
 
-Now, refer to this [PDF](https://github.com/bsom/machination/raw/master/images/encoder_address_soldering_map.pdf), which is a map of which pins need to be shorted to set the correct addresses for the encoders.  Note that the encoder board with the 5 pins for the Teensy is located in the lower right of the map.  Orient your 4x2 rectangle of encoder boards the same way as shown in the PDF and it will be very easy to get this right! :-)
+Now, refer to this [PDF](https://github.com/bsom/machination/blob/master/images/encoder_address_soldering_map.pdf), which is a map of which pins need to be shorted to set the correct addresses for the encoders.  Note that the encoder board with the 5 pins for the Teensy is located in the lower right of the map.  Orient your 4x2 rectangle of encoder boards the same way as shown in the PDF and it will be very easy to get this right! :-)
 
 Once all of the boards have had their addresses set, you can disassemble the 4x2 rectangle and solder the encoders themselves onto each board.
 

@@ -9,6 +9,8 @@ Download and install the Teensy Loader application from PJRC.  It is available [
 
 And now your Teensy is programmed, but it still needs headers in the right spot, which we'll do next.
 
-If you wish to edit the code yourself, you will need to install the Arduino development software available at [arduino.cc](http://arduino.cc) and the Teensyduino libraries available at [pjrc.com](https://www.pjrc.com/teensy/td_download.html).
+(If you wish to edit the code yourself, you will need to install the Arduino development software available at [arduino.cc](http://arduino.cc) and the Teensyduino libraries available at [pjrc.com](https://www.pjrc.com/teensy/td_download.html).)
 
-TO BE CONTINUED
+Using the headers from the Schmartboard header/jumper wire kit, carefully snap off a contiguous piece of header 14 pins long. You're actually going to solder them on backwards which is why a Teensy without pre-soldered pins is needed. Solder these pins to the Teensy as shown below.
+
+

@@ -9,6 +9,6 @@ The unit's faceplate houses:
  - Two exposed USB ports for the attachment of peripherals
  - Single power jack to power the entire device
 
-I did my best to construct this from off-the-shelf parts (very little easy-to-do soldering, no custom PCBs, no wacky or exotic components) but there is one laser cut acrylic part that can easily be ordered from an online laser cutting service.
+I did my best to construct this from off-the-shelf parts (very easy-to-do soldering, no custom PCBs, no wacky or exotic components) but there is one laser cut acrylic part that can easily be ordered from an online laser cutting service.
 
 Wanna see how I did it?  Click [Part 1](https://github.com/bsom/machination/wiki/Part-1:--Collecting-the-Parts) on the left!

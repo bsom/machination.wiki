@@ -20,3 +20,5 @@ The build requires the following items:
 - 18" USB Micro to USB A cable: This cable should come with the WaveShare Display.
 - HDMI U-Turn Adapter: This little adapter board should come with the WaveShare Display.
 - Panel-mount Power Jack 5.5mm x 2.1mm: The ones listed in the HARDWARE.MD file are cool as they are metal and include a little plug to keep them free from debris when not in use.
+
+Once you've gotten everything, continue onto [Part 2](https://github.com/bsom/machination/wiki/Part-2:--Laser-Cutting-the-Interface-Plate)!

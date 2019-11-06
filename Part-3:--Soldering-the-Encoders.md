@@ -30,7 +30,7 @@ Break off a 5-pin section of the headers from the Schmartboard header/jumper kit
 
 ![](https://github.com/bsom/machination/raw/master/images/encoders_Teensy_pins_2.png)
 
-We need to set an i2c address for each board. Luckily, the encoder boards have i2c address pads broken out.  We just need to short some pads with solder to set the proper addresses. Put the encoder boards together in the 4x2 rectangle configuration and flip them over so we can see the back, like this:
+We need to set an i2c address for each board. Luckily, the encoder boards have binary i2c address pads broken out.  We just need to short some pads with solder to set the proper addresses. Put the encoder boards together in the 4x2 rectangle configuration and flip them over so we can see the back, like this:
 
 ![](https://github.com/bsom/machination/raw/master/images/encoders_back_of_ring.png)
 

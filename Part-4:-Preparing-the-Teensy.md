@@ -11,6 +11,8 @@ And now your Teensy is programmed, but it still needs headers in the right spot,
 
 (If you wish to edit the code yourself, you will need to install the Arduino development software available at [arduino.cc](http://arduino.cc) and the Teensyduino libraries available at [pjrc.com](https://www.pjrc.com/teensy/td_download.html).)
 
-Using the headers from the Schmartboard header/jumper wire kit, carefully snap off a contiguous piece of header 14 pins long. You're actually going to solder them on backwards which is why a Teensy without pre-soldered pins is needed. Solder these pins to the Teensy as shown below.
+Using the headers from the Schmartboard header/jumper wire kit, carefully snap off a contiguous piece of header 14 pins long. You're actually going to solder them on backwards which is why a Teensy without pre-soldered pins is needed. Solder these pins to the Teensy as shown below:
 
+![](https://github.com/bsom/machination/raw/master/images/teensy_top_with_pins.png)
 
+Notice that the pins are on the 'wrong' side?  That's exactly what we want!  We want the back of the Teensy to remain flat so we can mount it later with double-sided tape.  You'll also retain access to the Teensy programming button should you want to update your Teensy in the future.

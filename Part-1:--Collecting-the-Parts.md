@@ -20,5 +20,6 @@ The build requires the following items:
 - 18" USB Micro to USB A cable: This cable should come with the WaveShare Display.
 - HDMI U-Turn Adapter: This little adapter board should come with the WaveShare Display.
 - Panel-mount Power Jack 5.5mm x 2.1mm: The ones listed in the HARDWARE.MD file are cool as they are metal and include a little plug to keep them free from debris when not in use.
+- Uxcell (or any brand) 5mm wide x 1mm thick single-sided adhesive foar tape: This foam tape keeps the display from coming directly in contact with the aluminum front panel.  Without it the risks of the aluminum front panel cracking the display is very high.  1mm thickness is important, if it is too thick the display will not appear to be flush with the front panel.  Unfortunately, this is usually only available in long rolls.  Use the rest to weatherproof your house!
 
 Once you've gotten everything, continue onto [Part 2](https://github.com/bsom/machination/wiki/Part-2:--Laser-Cutting-the-Interface-Plate)!

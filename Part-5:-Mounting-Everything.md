@@ -43,7 +43,7 @@ Cool!  Now, slide the HDMI port of the HDMI-to-mini DisplayPort adapter onto the
 
 ![](https://github.com/bsom/machination/raw/master/images/hdmi_adapter.png)
 
-Set this part aside for now.  We'll more onto the mounting this assembly on to the Aluminum Faceplate.
+Set this part aside for now.  We'll more onto mounting this assembly on to the Aluminum Faceplate.
 
 ---
 

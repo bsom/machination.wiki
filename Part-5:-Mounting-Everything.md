@@ -60,3 +60,5 @@ Mounting the Teensy on to the Aluminum Faceplate assembly.  You'll need:
 - Aluminum Faceplate assembly
 - Teensy
 - Double-sided mounting tape
+
+TO BE CONTINUED!

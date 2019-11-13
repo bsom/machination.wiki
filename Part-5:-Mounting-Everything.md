@@ -1,8 +1,8 @@
 Mounting of everything has to be done in multiple steps:
 1. Mounting the AMOLED display on the Interface Plate
 1. Mounting the NUC on the Aluminum Faceplate
-1. Mounting the external USB ports on the Aluminum Faceplate
-1. Mounting the encoders on the Aluminum Faceplate
+1. Mounting the External USB ports on the Aluminum Faceplate
+1. Mounting the Encoders on the Aluminum Faceplate
 1. Mounting the Teensy on the Aluminum Faceplate
 
 ---
@@ -39,3 +39,24 @@ Mounting the NUC on to the Aluminum Faceplate.  You'll need:
 - NUC (with SSD, SSD heatsink, and RAM installed)
 - Aluminum Faceplate
 - Standoff Kit
+
+---
+
+Mounting the External USB Ports on to the Aluminum Faceplate assembly.  You'll need:
+- Aluminum Faceplate assembly
+- The 2x USB Port Breakout Cable
+- Two mounting screws
+
+---
+
+Mounting the Encoders on to the Aluminum Faceplate assembly.  You'll need:
+- Aluminum Faceplate assembly
+- 8x finished Encoder Boards (including their mounting nuts)
+- 8x Encoder Knobs
+
+---
+
+Mounting the Teensy on to the Aluminum Faceplate assembly.  You'll need:
+- Aluminum Faceplate assembly
+- Teensy
+- Double-sided mounting tape

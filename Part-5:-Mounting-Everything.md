@@ -1,5 +1,7 @@
 Mounting of everything has to be done in multiple steps:
+1. Mounting the Power Jack on the Aluminum Faceplate
 1. Mounting the AMOLED display on the Interface Plate
+1. Mounting the AMOLED/Interface Plate assembly on the Aluminum Faceplate
 1. Mounting the NUC on the Aluminum Faceplate
 1. Mounting the External USB ports on the Aluminum Faceplate
 1. Mounting the Encoders on the Aluminum Faceplate
@@ -7,7 +9,17 @@ Mounting of everything has to be done in multiple steps:
 
 ---
 
-Let's start with the AMOLED display and Interface Plate. You'll need:
+Let's start with the power jack!  You'll need:
+- Power Jack
+- Aluminum Faceplate
+- Solder and Soldering Iron
+- Molex Power Wire for the NUC
+- Heat shrink tubing (optional)
+- Wire cutters/strippers
+
+---
+
+Mounting the AMOLED display to the Interface Plate. You'll need:
 - AMOLED Display
 - Interface Plate
 - HDMI U-Turn Adapter
@@ -31,7 +43,15 @@ Cool!  Now, slide the HDMI port of the HDMI-to-mini DisplayPort adapter onto the
 
 ![](https://github.com/bsom/machination/raw/master/images/hdmi_adapter.png)
 
-Set this part aside for now.  We'll more onto the mounting the NUD on to the Aluminum Faceplate.
+Set this part aside for now.  We'll more onto the mounting this assembly on to the Aluminum Faceplate.
+
+---
+
+Mounting the AMOLED/Interface Plate assembly on the Aluminum Faceplate.  You'll need:
+- Aluminum Faceplate assembly
+- AMOLED/Interface Plate assembly
+- Philips Screwdriver
+- Standoff Kit
 
 ---
 

@@ -12,21 +12,30 @@ Let's start with the AMOLED display and Interface Plate. You'll need:
 - Interface Plate
 - HDMI U-Turn Adapter
 - HDMI-to-mini DisplayPort adapter
-- Standoff kit
+- Eight Screws from the Standoff kit
 - Small Philips screwdriver
 
-First, insert the HDMI U-Turn adapter into the HDMI port on the AMOLED display.  This must be done first as it cannot be inserted after the interface plate is installed.
+First, insert the HDMI U-Turn adapter into the HDMI port on the AMOLED display.  This must be done first as it cannot be inserted after the Interface Plate is installed.
 
 ![](https://github.com/bsom/machination/raw/master/images/hdmiuturn.png)
 
-Then, align the interface plate on the rear of the AMOLED display, aligning the mounting holes in the interface plate with the standoffs on the rear of the AMOLED display.
+Then, align the Interface Plate on the rear of the AMOLED display, aligning the mounting holes in the Interface Plate with the standoffs on the rear of the AMOLED display.
 
 ![](https://github.com/bsom/machination/raw/master/images/interfaceplate_screws_1.png)
 
-Next, loosely install eight screws through the holes of the interface plate and into the AMOLED display.  Once all screws have been inserted loosely, they can then be tightened.  **DO NOT OVERTIGHTEN!**  You may crack the acrylic of the interface plate if you overtighten the screws. 
+Next, loosely install eight screws through the holes of the Interface Plate and into the AMOLED display.  Once all screws have been inserted loosely, they can then be tightened.  **DO NOT OVERTIGHTEN!**  You may crack the acrylic of the Interface Plate if you overtighten the screws. 
 
 ![](https://github.com/bsom/machination/raw/master/images/interfaceplate_screws_2.png)
 
-Cool!  Now, slide the HDMI port of the HDMI-to-mini DisplayPOrt adapter onto the HDMI U-Turn adapter, like this:
+Cool!  Now, slide the HDMI port of the HDMI-to-mini DisplayPort adapter onto the HDMI U-Turn adapter, like this:
 
 ![](https://github.com/bsom/machination/raw/master/images/hdmi_adapter.png)
+
+Set this part aside for now.  We'll more onto the mounting the NUD on to the Aluminum Faceplate.
+
+---
+
+Mounting the NUC on to the Aluminum Faceplate.  You'll need:
+- NUC (with SSD, SSD heatsink, and RAM installed)
+- Aluminum Faceplate
+- Standoff Kit

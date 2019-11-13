@@ -7,6 +7,7 @@ The unit's faceplate houses:
  - A 5.5" AMOLED 1080p Touch Screen
  - Eight endless encoders that send MIDI information
  - Two exposed USB ports for the attachment of peripherals
+ - Teensy Microcontroller for driving the encoders
  - Single power jack to power the entire device
 
 I did my best to construct this from off-the-shelf parts (easy-to-do soldering, no custom PCBs, no wacky or exotic components) but there is one laser cut acrylic part that can easily be ordered from an online laser cutting service.

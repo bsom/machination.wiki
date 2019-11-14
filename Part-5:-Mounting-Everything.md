@@ -9,7 +9,7 @@ Mounting of everything has to be done in multiple steps:
 
 ---
 
-Let's start with the power jack!  You'll need:
+1. Let's start with the power jack!  You'll need:
 - Power Jack
 - Aluminum Faceplate
 - Solder and Soldering Iron
@@ -19,7 +19,7 @@ Let's start with the power jack!  You'll need:
 
 ---
 
-Mounting the AMOLED display to the Interface Plate. You'll need:
+2. Mounting the AMOLED display to the Interface Plate. You'll need:
 - AMOLED Display
 - Interface Plate
 - HDMI U-Turn Adapter
@@ -47,7 +47,7 @@ Set this part aside for now.  We'll more onto mounting this assembly on to the A
 
 ---
 
-Mounting the AMOLED/Interface Plate assembly on the Aluminum Faceplate.  You'll need:
+3. Mounting the AMOLED/Interface Plate assembly on the Aluminum Faceplate.  You'll need:
 - Aluminum Faceplate assembly
 - AMOLED/Interface Plate assembly
 - Philips Screwdriver
@@ -55,28 +55,28 @@ Mounting the AMOLED/Interface Plate assembly on the Aluminum Faceplate.  You'll 
 
 ---
 
-Mounting the NUC on to the Aluminum Faceplate.  You'll need:
+4. Mounting the NUC on to the Aluminum Faceplate.  You'll need:
 - NUC (with SSD, SSD heatsink, and RAM installed)
 - Aluminum Faceplate
 - Standoff Kit
 
 ---
 
-Mounting the External USB Ports on to the Aluminum Faceplate assembly.  You'll need:
+5. Mounting the External USB Ports on to the Aluminum Faceplate assembly.  You'll need:
 - Aluminum Faceplate assembly
 - The 2x USB Port Breakout Cable
 - Two mounting screws
 
 ---
 
-Mounting the Encoders on to the Aluminum Faceplate assembly.  You'll need:
+6. Mounting the Encoders on to the Aluminum Faceplate assembly.  You'll need:
 - Aluminum Faceplate assembly
 - 8x finished Encoder Boards (including their mounting nuts)
 - 8x Encoder Knobs
 
 ---
 
-Mounting the Teensy on to the Aluminum Faceplate assembly.  You'll need:
+7. Mounting the Teensy on to the Aluminum Faceplate assembly.  You'll need:
 - Aluminum Faceplate assembly
 - Teensy
 - Double-sided mounting tape

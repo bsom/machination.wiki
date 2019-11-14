@@ -21,6 +21,10 @@ The NUC power cable comes with a Molex connector on each end, but we only need t
 
 ![](https://github.com/bsom/machination/raw/master/images/cutting_power_cable.png)
 
+Now we have to solder this cable onto our panel mount power jack.  The power cable we just cut has four wires but the power jack only has two solder terminals.  The power cable is redundant and has two wires for positive and two for negative.  We're going to join them together when we solder them to the power jack.
+
+If you're going to use heat shrink tubing (which I recommend) now is the time to cut two small pieces, about and inch long each, and slide one over each pair of cables: red and black.  You must slide these one now as they cannot be added after you solder on the jack!
+
 ---
 
 ### 2. Mounting the AMOLED display to the Interface Plate. You'll need:

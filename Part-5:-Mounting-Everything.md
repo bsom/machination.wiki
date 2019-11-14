@@ -1,4 +1,4 @@
-Mounting of everything has to be done in multiple steps:
+### Mounting of everything has to be done in multiple steps:
 1. Mounting the Power Jack on the Aluminum Faceplate
 1. Mounting the AMOLED display on the Interface Plate
 1. Mounting the AMOLED/Interface Plate assembly on the Aluminum Faceplate
@@ -9,7 +9,7 @@ Mounting of everything has to be done in multiple steps:
 
 ---
 
-1. Let's start with the power jack!  You'll need:
+### 1. Mounting the Power Jack.  You'll need:
 - Power Jack
 - Aluminum Faceplate
 - Solder and Soldering Iron
@@ -19,7 +19,7 @@ Mounting of everything has to be done in multiple steps:
 
 ---
 
-2. Mounting the AMOLED display to the Interface Plate. You'll need:
+### 2. Mounting the AMOLED display to the Interface Plate. You'll need:
 - AMOLED Display
 - Interface Plate
 - HDMI U-Turn Adapter
@@ -55,30 +55,31 @@ Set this part aside for now.  We'll more onto mounting this assembly on to the A
 
 ---
 
-4. Mounting the NUC on to the Aluminum Faceplate.  You'll need:
+### 4. Mounting the NUC on to the Aluminum Faceplate.  You'll need:
 - NUC (with SSD, SSD heatsink, and RAM installed)
 - Aluminum Faceplate
 - Standoff Kit
 
 ---
 
-5. Mounting the External USB Ports on to the Aluminum Faceplate assembly.  You'll need:
+### 5. Mounting the External USB Ports on to the Aluminum Faceplate assembly.  You'll need:
 - Aluminum Faceplate assembly
 - The 2x USB Port Breakout Cable
 - Two mounting screws
 
 ---
 
-6. Mounting the Encoders on to the Aluminum Faceplate assembly.  You'll need:
+### 6. Mounting the Encoders on to the Aluminum Faceplate assembly.  You'll need:
 - Aluminum Faceplate assembly
 - 8x finished Encoder Boards (including their mounting nuts)
 - 8x Encoder Knobs
 
 ---
 
-7. Mounting the Teensy on to the Aluminum Faceplate assembly.  You'll need:
+### 7. Mounting the Teensy on to the Aluminum Faceplate assembly.  You'll need:
 - Aluminum Faceplate assembly
 - Teensy
 - Double-sided mounting tape
+- Jumper wires from the Schmartboard kit
 
-TO BE CONTINUED!
+### TO BE CONTINUED!

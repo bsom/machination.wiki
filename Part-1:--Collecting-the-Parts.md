@@ -1,7 +1,7 @@
 (Much of this data is duplicated in HARDWARE.MD.  See HARDWARE.MD for links to sources of hardware.)
 
 The build requires the following items:
- - Intel NUC NUC5i5MYBE board: I chose this board because of its relatively low price on the secondary market versus its performance.  Hit up [eBay](https://www.ebay.com/sch/i.html?_nkw=NUC5i5MYBE) and you can usually find a good deal on this model.  Other models may work but I cannot guarantee their compatibility with the hardware listen below.
+ - Intel NUC NUC5i5MYBE Board: I chose this board because of its relatively low price on the secondary market versus its performance.  Hit up [eBay](https://www.ebay.com/sch/i.html?_nkw=NUC5i5MYBE) and you can usually find a good deal on this model.  Other models may work but I cannot guarantee their compatibility with the hardware listen below.
  - 2x 4GB DDR3L-1866 SO-DIMMs, or whatever memory configuration you wish to use. I had a pair of these from Crucial lying around so they worked for me.
  - Samsung 860 EVO SATA m.2 SSD: Pick your own size and manufacturer, I like Samsung.  Make sure it is **m.2 SATA** and **NOT NVMe** or some other SSD configuration.
  - SATA m.2 SSD Heatsink: These drives can get a bit warm so adding a heatsink doesn't hurt, especially in a semi-closed environment like a Eurorack case.  This doesn't have to be fancy.  No one is going to see it but you!

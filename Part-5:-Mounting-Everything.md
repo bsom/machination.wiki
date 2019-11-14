@@ -17,6 +17,10 @@
 - Heat shrink tubing (optional)
 - Wire cutters/strippers
 
+The NUC power cable comes with a Molex connector on each end, but we only need the one on the end that mates with the connector on the NUC itself.  The other connector needs to be snipped off.  Cut as close to the connector as you can.  It is better to have too much cable instead of not enough.  See the image below to be sure you are cutting off the correct connector:
+
+![](https://github.com/bsom/machination/raw/master/images/cutting_power_cable.png)
+
 ---
 
 ### 2. Mounting the AMOLED display to the Interface Plate. You'll need:

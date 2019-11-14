@@ -1,4 +1,4 @@
-### Mounting of everything has to be done in multiple steps:
+## Mounting of everything has to be done in multiple steps:
 1. Mounting the Power Jack on the Aluminum Faceplate
 1. Mounting the AMOLED display on the Interface Plate
 1. Mounting the AMOLED/Interface Plate assembly on the Aluminum Faceplate

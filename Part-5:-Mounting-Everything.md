@@ -43,7 +43,7 @@ Cool!  Now, slide the HDMI port of the HDMI-to-mini DisplayPort adapter onto the
 
 ![](https://github.com/bsom/machination/raw/master/images/hdmi_adapter.png)
 
-Set this part aside for now.  We'll more onto mounting this assembly on to the Aluminum Faceplate.
+It's a tight fit but that's good.  We don't want it to work itself off of the HDMI U-Turn Adapter.  Set this part aside for now.  We'll more onto mounting this assembly on to the Aluminum Faceplate.
 
 ---
 

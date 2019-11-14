@@ -47,7 +47,7 @@ It's a tight fit but that's good.  We don't want it to work itself off of the HD
 
 ---
 
-3. Mounting the AMOLED/Interface Plate assembly on the Aluminum Faceplate.  You'll need:
+### 3. Mounting the AMOLED/Interface Plate assembly on the Aluminum Faceplate.  You'll need:
 - Aluminum Faceplate assembly
 - AMOLED/Interface Plate assembly
 - Philips Screwdriver

@@ -21,7 +21,7 @@ The NUC power cable comes with a Molex connector on each end, but we only need t
 ![](https://github.com/bsom/machination/raw/master/images/cutting_power_cable.png)
 
 
-### Step 2: Preparing the Heat Shrink
+### 2: Preparing the Heat Shrink
 
 Now we have to solder this cable onto our panel mount power jack.  The power cable we just cut has four wires but the power jack only has two solder terminals.  The power cable is redundant and has two wires for positive and two for negative.  We're going to join them together when we solder them to the power jack.
 
@@ -41,7 +41,7 @@ Now you have three pieces of heat shrink tubing on the cable, one that is holdin
 
 But don't heat anything up yet!  We have to finish soldering first.
 
-### Step 3: Stripping, Twisting and Tinning
+### 3: Stripping, Twisting and Tinning
 
 Using a wire stripper (or the notch in your front tooth like I do!), strip all four wires, exposing about 1/4" on each, then twist the ends, like this:
 
@@ -73,3 +73,9 @@ Then feed the tinned end of the black wires into the hole on the negative lead o
 ![](https://github.com/bsom/machination/blob/master/images/power_jack_both_soldered.png?raw=true)
 
 See how I pushed the black tinned wires from the inside of the hole in the negative lead and then soldered them to the outer flat surface of the negative lead?  It just makes soldering and heat shrinking easier. But really, you can also just lay the black tinned wires onto the surface of the negative lead and solder it down.  Personal preference. :-)
+
+### 4: Let's Get Shrinking
+
+Slide the two thinner heat shrink tubes up and over the leads of the power jack, like so:
+
+![](https://github.com/bsom/machination/raw/master/images/power_jack_slide_small_heat_shrink.png)

@@ -9,8 +9,10 @@ What you'll need:
 - Heat Shrink Tube Kit (optional but HIGHLY recommended)
 - Heat gun or hair dryer (optional but HIGHLY recommended)
 
+
 ### 0: Mount the Jack in the Faceplate
 (Awaiting faceplate....will update when it arrives)
+
 
 ### 1: Prepare the Molex Cable
 
@@ -18,7 +20,8 @@ The NUC power cable comes with a Molex connector on each end, but we only need t
 
 ![](https://github.com/bsom/machination/raw/master/images/cutting_power_cable.png)
 
-### Step 2: Heat Shrink!
+
+### Step 2: Preparing the Heat Shrink
 
 Now we have to solder this cable onto our panel mount power jack.  The power cable we just cut has four wires but the power jack only has two solder terminals.  The power cable is redundant and has two wires for positive and two for negative.  We're going to join them together when we solder them to the power jack.
 
@@ -36,3 +39,28 @@ Now you have three pieces of heat shrink tubing on the cable, one that is holdin
 
 ![](https://github.com/bsom/machination/raw/master/images/power_jack_both_heat_shrinks.png)
 
+But don't heat anything up yet!  We have to finish soldering first.
+
+### Step 3: Stripping, Twisting and Tinning
+
+Using a wire stripper (or the notch in your front tooth like I do!), strip all four wires, exposing about 1/4" on each, then twist the ends, like this:
+
+![](https://github.com/bsom/machination/raw/master/images/power_jack_stripped_wires.png)
+
+The four wires of the cable really only need to be two, so let's connect the two red wires together and the two black wires together.  Simply twist their ends carefully, but tightly, together, like this:
+
+![](https://github.com/bsom/machination/raw/master/images/power_jack_twist_wires.png)
+
+Now let's make this more permanent by tinning the ends of the wires.  No need to blob it on, simply wetting the wires with a bit of solder will make soldering them to the jack later a little easier.  They should look like this:
+
+![](https://github.com/bsom/machination/raw/master/images/power_jack_tin_wire_pairs.png)
+
+
+
+### Step 4: Soldering the Cable to the Jack
+
+Remember, the following pictures show this happening without the jack on the faceplate, but that was done only for these pictures. MOUNT THE JACK TO THE FACEPLATE FIRST!
+
+Fill the solder cup on the tip of the power jack.  Don't over do it.  You need just enough solder to wet the cup and fill it a little.  It should look like this:
+
+![](https://github.com/bsom/machination/raw/master/images/power_jack_fill_solder_cup.png)

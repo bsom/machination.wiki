@@ -7,6 +7,7 @@ The unit's faceplate houses:
  - A 5.5" AMOLED 1080p Touch Screen
  - Eight endless encoders that send MIDI information
  - Two exposed USB ports for the attachment of peripherals
+ - One exposed miniDisplayPort for hooking up a second display/development
  - Teensy Microcontroller for driving the encoders
  - Single power jack to power the entire device
 

@@ -56,7 +56,6 @@ Now let's make this more permanent by tinning the ends of the wires.  No need to
 ![](https://github.com/bsom/machination/raw/master/images/power_jack_tin_wire_pairs.png)
 
 
-
 ### Step 4: Soldering the Cable to the Jack
 
 Remember, the following pictures show this happening without the jack on the faceplate, but that was done only for these pictures. MOUNT THE JACK TO THE FACEPLATE FIRST!
@@ -64,3 +63,8 @@ Remember, the following pictures show this happening without the jack on the fac
 Fill the solder cup on the tip of the power jack.  Don't over do it.  You need just enough solder to wet the cup and fill it a little.  It should look like this:
 
 ![](https://github.com/bsom/machination/raw/master/images/power_jack_fill_solder_cup.png)
+
+Then, while heating the solder cup, slide the tinned red wire pair into the cup, heating the entire thing until the solder flows.  DO NOT OVERHEAT THE JACK.  If you slip up, let the jack cool then try again.  Getting the jack too hot can warp the plastic components inside the jack.  We're looking for something like this:
+
+![](https://github.com/bsom/machination/raw/master/images/power_jack_positive_soldered.png)
+

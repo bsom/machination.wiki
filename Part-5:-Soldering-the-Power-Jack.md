@@ -72,4 +72,4 @@ Then feed the tinned end of the black wires into the hole on the negative lead o
 
 ![](https://github.com/bsom/machination/blob/master/images/power_jack_both_soldered.png?raw=true)
 
-See how I pushed the black tinned wires from the inside of the hole in the negative lead and then soldered them to the outer flat surface of the negative lead?  It just makes soldering and heat shrinking easier.
+See how I pushed the black tinned wires from the inside of the hole in the negative lead and then soldered them to the outer flat surface of the negative lead?  It just makes soldering and heat shrinking easier. But really, you can also just lay the black tinned wires onto the surface of the negative lead and solder it down.  Personal preference. :-)

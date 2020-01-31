@@ -68,3 +68,8 @@ Then, while heating the solder cup, slide the tinned red wire pair into the cup,
 
 ![](https://github.com/bsom/machination/raw/master/images/power_jack_positive_soldered.png)
 
+Then feed the tinned end of the black wires into the hole on the negative lead of the power jack.  I feed them in from underneath so the tinned end is sitting on the outside of the negative lead.  Solder the black wires to the negative lead.  You should have something like this:
+
+![](https://github.com/bsom/machination/blob/master/images/power_jack_both_soldered.png?raw=true)
+
+See how I pushed the black tinned wires from the inside of the hole in the negative lead and then soldered them to the outer flat surface of the negative lead?  It just makes soldering and heat shrinking easier.

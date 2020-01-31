@@ -79,3 +79,5 @@ See how I pushed the black tinned wires from the inside of the hole in the negat
 Slide the two thinner heat shrink tubes up and over the leads of the power jack, like so:
 
 ![](https://github.com/bsom/machination/raw/master/images/power_jack_slide_small_heat_shrink.png)
+
+Now, get your heat gun (or hair dryer on the hottest setting) and shrink the tubes!  Don't heat it up too much.  Just enough to shrink the tubes around the power jack pins and the wires.  This adds physical strength and shorting protection to the solder joints.

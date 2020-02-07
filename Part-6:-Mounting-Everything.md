@@ -3,6 +3,7 @@
 1. Mounting the AMOLED/Interface Plate assembly on the Aluminum Faceplate
 1. Mounting the NUC on the Aluminum Faceplate
 1. Mounting the External USB ports on the Aluminum Faceplate
+1. Mounting the External miniDisplayPort on the Aluminum Faceplate
 1. Mounting the Encoders on the Aluminum Faceplate
 1. Mounting the Teensy on the Aluminum Faceplate
 
@@ -60,14 +61,21 @@ It's a tight fit but that's good.  We don't want it to work itself off of the HD
 
 ---
 
-### 5. Mounting the Encoders on the Aluminum Faceplate assembly.  You'll need:
+### 5. Mounting the External miniDisplayPort on the Aluminum Faceplate assembly.  You'll need:
+- Aluminum Faceplate assembly
+- The miniDisplayPort Panel Mount Cable
+- Two mounting screws
+
+---
+
+### 6. Mounting the Encoders on the Aluminum Faceplate assembly.  You'll need:
 - Aluminum Faceplate assembly
 - 8x finished Encoder Boards (including their mounting nuts)
 - 8x Encoder Knobs
 
 ---
 
-### 6. Mounting the Teensy on the Aluminum Faceplate assembly.  You'll need:
+### 7. Mounting the Teensy on the Aluminum Faceplate assembly.  You'll need:
 - Aluminum Faceplate assembly
 - Teensy
 - Double-sided mounting tape

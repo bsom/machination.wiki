@@ -49,7 +49,8 @@ It's a tight fit but that's good.  We don't want it to work itself off of the HD
 
 ### 3. Mounting the NUC on the Aluminum Faceplate.  You'll need:
 - NUC (with SSD, SSD heatsink, and RAM installed)
-- Aluminum Faceplate
+- Aluminum Faceplate assembly
+- Philips Screwdriver
 - Standoff Kit
 
 ---
@@ -72,12 +73,14 @@ It's a tight fit but that's good.  We don't want it to work itself off of the HD
 - Aluminum Faceplate assembly
 - 8x finished Encoder Boards (including their mounting nuts)
 - 8x Encoder Knobs
+- Socket for Encoder Nuts (SIZE?)
 
 ---
 
 ### 7. Mounting the Teensy on the Aluminum Faceplate assembly.  You'll need:
 - Aluminum Faceplate assembly
 - Teensy
+- MicroUSB to USB-B Cable
 - Double-sided mounting tape
 - Jumper wires from the Schmartboard kit
 

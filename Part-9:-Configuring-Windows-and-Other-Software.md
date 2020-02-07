@@ -2,6 +2,7 @@
 
 The software I've used on by build consists of the following:
 
+ - Windows 10 (of course)
  - Ableton Live 9.x (lower versions will not work properly)
  - LiveOSC (I recommend my repository since I may makes changes particular to this project: https://github.com/bsom/LiveOSC)
  - LoopBe1, available here: https://www.nerds.de/en/loopbe1.html

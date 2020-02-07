@@ -55,8 +55,7 @@ Now let's make this more permanent by tinning the ends of the wires.  No need to
 
 ![](https://github.com/bsom/machination/raw/master/images/power_jack_tin_wire_pairs.png)
 
-
-### Step 4: Soldering the Cable to the Jack
+### 4: Soldering the Cable to the Jack
 
 Remember, the following pictures show this happening without the jack on the faceplate, but that was done only for these pictures. MOUNT THE JACK TO THE FACEPLATE FIRST!
 
@@ -74,7 +73,7 @@ Then feed the tinned end of the black wires into the hole on the negative lead o
 
 See how I pushed the black tinned wires from the inside of the hole in the negative lead and then soldered them to the outer flat surface of the negative lead?  It just makes soldering and heat shrinking easier. But really, you can also just lay the black tinned wires onto the surface of the negative lead and solder it down.  Personal preference. :-)
 
-### 4: Let's Get Shrinking
+### 5: Let's Get Shrinking
 
 Slide the two thinner heat shrink tubes up and over the leads of the power jack, like so:
 

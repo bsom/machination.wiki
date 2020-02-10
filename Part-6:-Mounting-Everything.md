@@ -1,10 +1,10 @@
 ## Mounting of everything has to be done in multiple steps:
 1. Mounting the AMOLED display on the Interface Plate
 1. Mounting the AMOLED/Interface Plate assembly on the Aluminum Faceplate
+1. Mounting the Encoders on the Aluminum Faceplate
 1. Mounting the NUC on the Aluminum Faceplate
 1. Mounting the External USB ports on the Aluminum Faceplate
 1. Mounting the External miniDisplayPort on the Aluminum Faceplate
-1. Mounting the Encoders on the Aluminum Faceplate
 1. Mounting the Teensy on the Aluminum Faceplate
 
 ---

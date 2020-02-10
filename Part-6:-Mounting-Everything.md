@@ -42,16 +42,16 @@ It's a tight fit but that's good.  We don't want it to work itself off of the HD
 ### 2. Mounting the AMOLED/Interface Plate assembly on the Aluminum Faceplate.  You'll need:
 - Aluminum Faceplate assembly
 - AMOLED/Interface Plate assembly
-- Philips Screwdriver
-- Standoff Kit
+- 4x screws (details forthcoming)
+- Single-sided foam tape (two pieces 5 1/4" long, two pieces approx. 2 10/16" long)
 
----
 
-### 3. Mounting the NUC on the Aluminum Faceplate.  You'll need:
-- NUC (with SSD, SSD heatsink, and RAM installed)
+
+### 3. Mounting the Encoders on the Aluminum Faceplate assembly.  You'll need:
 - Aluminum Faceplate assembly
-- Philips Screwdriver
-- Standoff Kit
+- 8x finished Encoder Boards (including their mounting nuts)
+- 8x Encoder Knobs
+- Socket for Encoder Nuts (SIZE?)
 
 ---
 
@@ -69,11 +69,10 @@ It's a tight fit but that's good.  We don't want it to work itself off of the HD
 
 ---
 
-### 6. Mounting the Encoders on the Aluminum Faceplate assembly.  You'll need:
+### 6. Mounting the NUC on the Aluminum Faceplate.  You'll need:
+- NUC (with SSD, SSD heatsink, and RAM installed)
 - Aluminum Faceplate assembly
-- 8x finished Encoder Boards (including their mounting nuts)
-- 8x Encoder Knobs
-- Socket for Encoder Nuts (SIZE?)
+- Philips Screwdriver
 
 ---
 

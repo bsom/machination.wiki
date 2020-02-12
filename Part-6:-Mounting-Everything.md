@@ -5,6 +5,7 @@
 1. Mounting the NUC on the Aluminum Faceplate
 1. Mounting the External USB ports on the Aluminum Faceplate
 1. Mounting the External miniDisplayPort on the Aluminum Faceplate
+1. Mounting the Power Switch/LED
 1. Mounting the Teensy on the Aluminum Faceplate
 
 ---
@@ -76,11 +77,18 @@ It's a tight fit but that's good.  We don't want it to work itself off of the HD
 
 ---
 
-### 7. Mounting the Teensy on the Aluminum Faceplate assembly.  You'll need:
-- Aluminum Faceplate assembly
+### 7. Mounting the Power Switch/LED. You'll need:
+ - Combo Power Switch/LED
+ - Socket for the switch mounting nut
+ - Soldering Iron
+
+---
+
+### 8. Mounting the Teensy on the Aluminum Faceplate assembly.  You'll need:
+- Aluminum Faceplate Assembly
 - Teensy
 - MicroUSB to USB-B Cable
-- Double-sided mounting tape
-- Jumper wires from the Schmartboard kit
+- Scotch Double-sided Mounting Tape
+- Jumper wires from the Schmartboard Kit
 
 ### TO BE CONTINUED!

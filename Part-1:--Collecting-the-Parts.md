@@ -23,6 +23,8 @@ The build requires the following items:
 - Panel-mount Power Jack 5.5mm x 2.1mm: The ones listed in the HARDWARE.MD file are cool as they are metal and include a little plug to keep them free from debris when not in use.
 - Uxcell (or any brand) 5mm wide x 1mm thick single-sided adhesive foam tape: This foam tape keeps the display from coming directly in contact with the aluminum front panel.  Without it the risk of the aluminum front panel cracking the display is very high.  1mm thickness is important, if it is too thick the display will not appear to be flush with the front panel.  Unfortunately, this is usually only available in long rolls.  Use the rest to weatherproof your house or keep your kitchen cabinets from slamming!
 - Heatshrink tubing kit: There are a million opportunities to use this stuff when working with electronics, so it is easier to buy a kit instead of a huge spool of a single size.  Kits like this one are cheap and come in their own plastic box to keep everything neat.  We won't need much but you can use the leftovers on your next project!
-
+ - Combo Power Switch/ Power LED: This button acts as a power button to both turn the unit on and off as well as a power LED.  I tried to keep it small but low profile to prevent accidentally hitting the button.
+ - Scotch Foam Mounting Tape: Since the Teensy lacks any mounting holes, I use this double sided tape to stick it to the back of the faceplate.
+ - Micro SATA Cables Internal 2mm Rectangular Connector 10 Pin Female to Male 12 Inches: This cable will be 'edited' to allow us to use the Power/Reset/HDD header on the Nuc with our combo power button/LED.
 
 Once you've gotten everything, continue onto [Part 2](https://github.com/bsom/machination/wiki/Part-2:--Laser-Cutting-the-Interface-Plate)!

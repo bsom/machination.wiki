@@ -46,7 +46,7 @@ It's a tight fit but that's good.  We don't want it to work itself off of the HD
 - 4x screws (details forthcoming)
 - Single-sided foam tape (two pieces 5 1/4" long, two pieces approx. 2 10/16" long)
 
-
+---
 
 ### 3. Mounting the Encoders on the Aluminum Faceplate assembly.  You'll need:
 - Aluminum Faceplate assembly

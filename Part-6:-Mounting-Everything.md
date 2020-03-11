@@ -4,7 +4,6 @@
 1. Mounting the Encoders on the Aluminum Faceplate
 1. Mounting the NUC on the Aluminum Faceplate
 1. Mounting the External USB ports on the Aluminum Faceplate
-1. Mounting the External miniDisplayPort on the Aluminum Faceplate
 1. Mounting the Power Switch/LED
 1. Mounting the Teensy on the Aluminum Faceplate
 
@@ -63,21 +62,14 @@ It's a tight fit but that's good.  We don't want it to work itself off of the HD
 
 ---
 
-### 5. Mounting the External miniDisplayPort on the Aluminum Faceplate assembly.  You'll need:
-- Aluminum Faceplate assembly
-- The miniDisplayPort Panel Mount Cable
-- Two 4-40 Mounting screws
-
----
-
-### 6. Mounting the NUC on the Aluminum Faceplate.  You'll need:
+### 5. Mounting the NUC on the Aluminum Faceplate.  You'll need:
 - NUC (with SSD, SSD heatsink, and RAM installed)
 - Aluminum Faceplate assembly
 - Philips Screwdriver
 
 ---
 
-### 7. Mounting the Power Switch/LED. You'll need:
+### 6. Mounting the Power Switch/LED. You'll need:
  - Combo Power Switch/LED
  - Socket for the switch mounting nut
  - Soldering Iron
@@ -86,7 +78,7 @@ It's a tight fit but that's good.  We don't want it to work itself off of the HD
 
 ---
 
-### 8. Mounting the Teensy on the Aluminum Faceplate assembly.  You'll need:
+### 7. Mounting the Teensy on the Aluminum Faceplate assembly.  You'll need:
 - Aluminum Faceplate Assembly
 - Teensy
 - MicroUSB to USB-B Cable

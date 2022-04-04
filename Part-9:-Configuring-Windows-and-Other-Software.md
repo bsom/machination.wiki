@@ -2,7 +2,7 @@
 
 The software I've used on by build consists of the following:
 
- - Windows 10 (of course)
+ - Windows 10
  - Ableton Live 11.x (lower versions will not work properly)
  - [AbletonOSC](https://github.com/ideoforms/AbletonOSC)
  - Python 3.x (any distribution should work, but the official one is here: https://www.python.org/downloads/windows/)

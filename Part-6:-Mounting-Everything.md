@@ -74,7 +74,7 @@ It's a tight fit but that's good.  We don't want it to work itself off of the HD
  - Socket for the switch mounting nut
  - Soldering Iron
  - Heat Shrink Tubing Kit
- - 10 Pin 2.0mm Ribbon Cable
+ - About 20" of solid core wire
 
 ---
 
